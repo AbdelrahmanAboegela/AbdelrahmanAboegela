@@ -88,7 +88,7 @@ My research interests include **Arabic NLP safety, hybrid GraphRAG architectures
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=AbdelrahmanAboegela&theme=dark&background=0D1117&ring=FF9500&fire=FF9500&currStreakLabel=FF9500&border=30363D&stroke=30363D" alt="GitHub Contribution Streak" />
+  <img src="https://streak-stats.demolab.com?user=AbdelrahmanAboegela&theme=dark&background=0D1117&ring=FF9500&fire=FF9500&currStreakLabel=FF9500&border=30363D&stroke=30363D&v=2" alt="GitHub Contribution Streak" />
 </p>
 
 <p align="center">
